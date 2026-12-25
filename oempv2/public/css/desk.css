@@ -26,7 +26,7 @@ body, frappe-session-status {
 }
 @media (min-width: 576px) {
     body {
-        background-color: #9cc4ea !important;
+       background-color: #59a470 !important; 
 }
 }
 .login-content.page-card {

@@ -1,4 +1,11 @@
   @import url('fontscss');
+     .company-switcher-list .company-logo-img {
+    margin-left: 60px !important;
+    max-width: 500% !important;
+    max-height: 100% !important;
+    border-radius: 5px !important;
+    object-fit: contain;
+}
   .body-sidebar {
         
             width: 50px;
@@ -264,11 +271,7 @@ modal-content {
     .main-section {
         background-color: #d0cae3;
     }
-    .company-switcher-list .company-logo-img {
-    margin-left: 60px !important;
-    max-width: 500% !important;
-    max-height: 100% !important;
-    border-radius: 5px !important;
-    object-fit: contain;
-}
+ 
+
+
 }

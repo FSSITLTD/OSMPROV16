@@ -147,7 +147,11 @@ desktop-modal {
     box-shadow: 0 .25rem .5rem #00000080;
     outline: 0;
 }
+:root {
+        --desk-sidebar-bg: #6d4040 !important;
+}
 :root, [data-theme=light] {
+    --desk-sidebar-bg: #6d4040 !important;
     --brand-color: var(--primary);
     --padding-xs: 5px;
     --padding-sm: 7px;
@@ -261,9 +265,9 @@ desktop-modal {
 }
 .company-switcher-list .company-logo-img {
     margin-left: 60px !important;
-    max-width: 500%;
-    max-height: 100%;
-    border-radius: 5px;
+    max-width: 500% !important;
+    max-height: 100% !important;
+    border-radius: 5px !important;
     object-fit: contain;
 }
 }

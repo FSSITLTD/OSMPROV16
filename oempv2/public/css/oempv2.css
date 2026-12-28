@@ -146,7 +146,11 @@ modal-content {
     box-shadow: 0 .25rem .5rem #00000080;
     outline: 0;
 }
+:root {
+        --desk-sidebar-bg: #6d4040 !important;
+}
 :root, [data-theme=light] {
+    --desk-sidebar-bg: #6d4040 !important;
     --brand-color: var(--primary);
     --padding-xs: 5px;
     --padding-sm: 7px;
